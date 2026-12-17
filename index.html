@@ -18,19 +18,19 @@
   <section class="tela hero-tela ativa" data-tela="entrada" aria-labelledby="t-entrada">
     <div class="palco">
       <div class="topo-marca"><img class="logo" alt="" hidden><span class="selo" data-marca="selo">DAE Jundiaí</span></div>
-      <p class="balao" id="balao-entrada">Oi! Quantas bolinhas você acha que cabem?</p>
+      <p class="balao" id="balao-entrada">Oi! Quantas gotas você acha que cabem?</p>
       <div class="mascote-slot gigante" data-estado="boasvindas"></div>
     </div>
     <div class="folha">
       <h1 id="t-entrada" tabindex="-1" data-marca="titulo">Palpite DAE de Jundiaí</h1>
-      <p class="sub">Quantas bolinhas cabem no recipiente? Dê o seu palpite. Cada pessoa palpita uma vez só.</p>
+      <p class="sub">Quantas gotas cabem na caixa? Dê o seu palpite. Cada pessoa palpita uma vez só.</p>
       <form id="form-entrada" novalidate autocomplete="off">
         <label class="campo"><span>Seu nome</span>
           <input name="nome" maxlength="60" autocomplete="name" enterkeyhint="next" required placeholder="Como você se chama?"></label>
         <label class="campo"><span>Seu setor</span>
           <input name="setor" maxlength="60" enterkeyhint="next" required placeholder="Onde você trabalha no DAE?"></label>
         <label class="campo"><span>Seu palpite</span>
-          <input name="palpite" inputmode="numeric" pattern="[0-9]*" maxlength="7" enterkeyhint="go" required placeholder="Quantas bolinhas?"></label>
+          <input name="palpite" inputmode="numeric" pattern="[0-9]*" maxlength="7" enterkeyhint="go" required placeholder="Quantas gotas?"></label>
         <p class="erro-campo" id="erro-entrada" role="alert"></p>
         <button class="btn principal" type="submit">Revisar palpite</button>
       </form>
@@ -45,7 +45,7 @@
     </div>
     <div class="folha">
       <h1 id="t-confirmar" tabindex="-1">Seu palpite é este?</h1>
-      <p class="pontos-grande"><b id="conf-palpite">0</b> <span>bolinhas</span></p>
+      <p class="pontos-grande"><b id="conf-palpite">0</b> <span>gotas</span></p>
       <p class="nota">Depois de enviar, não dá para mudar.</p>
       <p class="erro-campo" id="erro-confirmar" role="alert"></p>
       <button class="btn principal" id="btn-enviar" type="button">Enviar palpite</button>
@@ -61,7 +61,7 @@
     </div>
     <div class="folha">
       <h1 id="t-registrado" tabindex="-1">Palpite enviado</h1>
-      <p class="pontos-grande"><b id="reg-palpite">0</b> <span>bolinhas</span></p>
+      <p class="pontos-grande"><b id="reg-palpite">0</b> <span>gotas</span></p>
       <dl class="cartoes duplo">
         <div><dt>Enviado às</dt><dd id="reg-horario">-</dd></div>
         <div><dt>Horário de</dt><dd>Brasília</dd></div>

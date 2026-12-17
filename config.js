@@ -1,7 +1,7 @@
 // Configuração do Palpite DAE de Jundiaí.
 // API_URL: cole aqui a URL do web app do Apps Script (termina em /exec).
 export const CONFIG = {
-  API_URL: "",
+  API_URL: "https://script.google.com/macros/s/AKfycbxgKgP90QipX4TvTlQwN_54NJIgI9tICWLoVBPTSjYp6rM771xgIakHk9GZmv5rCUUjBg/exec",
   // Poses da mascote (WebP com fundo transparente, em assets/mascote/). Cada tela usa uma pose pelo nome.
   POSES: {
     boasvindas: "assets/mascote/boasvindas.webp",     // entrada

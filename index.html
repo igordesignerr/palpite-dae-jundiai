@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0A5CD6">
+  <title>Palpite DAE de Jundiaí</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <!-- 1. Entrada -->
+  <section class="tela hero-tela ativa" data-tela="entrada" aria-labelledby="t-entrada">
+    <div class="palco">
+      <div class="topo-marca"><img class="logo" alt="" hidden><span class="selo" data-marca="selo">DAE Jundiaí</span></div>
+      <p class="balao" id="balao-entrada">Oi! Quantas bolinhas você acha que cabem?</p>
+      <div class="mascote-slot gigante" data-estado="boasvindas"></div>
+    </div>
+    <div class="folha">
+      <h1 id="t-entrada" tabindex="-1" data-marca="titulo">Palpite DAE de Jundiaí</h1>
+      <p class="sub">Quantas bolinhas cabem no recipiente? Dê o seu palpite. Cada pessoa palpita uma vez só.</p>
+      <form id="form-entrada" novalidate autocomplete="off">
+        <label class="campo"><span>Seu nome</span>
+          <input name="nome" maxlength="60" autocomplete="name" enterkeyhint="next" required placeholder="Como você se chama?"></label>
+        <label class="campo"><span>Seu setor</span>
+          <input name="setor" maxlength="60" enterkeyhint="next" required placeholder="Onde você trabalha no DAE?"></label>
+        <label class="campo"><span>Seu palpite</span>
+          <input name="palpite" inputmode="numeric" pattern="[0-9]*" maxlength="7" enterkeyhint="go" required placeholder="Quantas bolinhas?"></label>
+        <p class="erro-campo" id="erro-entrada" role="alert"></p>
+        <button class="btn principal" type="submit">Revisar palpite</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 2. Confirmar -->
+  <section class="tela hero-tela" data-tela="confirmar" aria-labelledby="t-confirmar" hidden>
+    <div class="palco">
+      <p class="balao">Confere antes de enviar!</p>
+      <div class="mascote-slot gigante" data-estado="pensando"></div>
+    </div>
+    <div class="folha">
+      <h1 id="t-confirmar" tabindex="-1">Seu palpite é este?</h1>
+      <p class="pontos-grande"><b id="conf-palpite">0</b> <span>bolinhas</span></p>
+      <p class="nota">Depois de enviar, não dá para mudar.</p>
+      <p class="erro-campo" id="erro-confirmar" role="alert"></p>
+      <button class="btn principal" id="btn-enviar" type="button">Enviar palpite</button>
+      <button class="btn secundario" id="btn-corrigir" type="button">Corrigir</button>
+    </div>
+  </section>
+
+  <!-- 3. Palpite registrado -->
+  <section class="tela hero-tela" data-tela="registrado" aria-labelledby="t-registrado" hidden>
+    <div class="palco">
+      <p class="balao">Palpite registrado!</p>
+      <div class="mascote-slot gigante" data-estado="festa"></div>
+    </div>
+    <div class="folha">
+      <h1 id="t-registrado" tabindex="-1">Palpite enviado</h1>
+      <p class="pontos-grande"><b id="reg-palpite">0</b> <span>bolinhas</span></p>
+      <dl class="cartoes duplo">
+        <div><dt>Enviado às</dt><dd id="reg-horario">-</dd></div>
+        <div><dt>Horário de</dt><dd>Brasília</dd></div>
+      </dl>
+      <p class="nota">Obrigado por participar! A organização avisa o resultado no evento.</p>
+    </div>
+  </section>
+
+  <!-- 4. Já palpitou -->
+  <section class="tela hero-tela" data-tela="jajogou" aria-labelledby="t-jajogou" hidden>
+    <div class="palco">
+      <p class="balao">Seu palpite já está valendo!</p>
+      <div class="mascote-slot gigante" data-estado="celular"></div>
+    </div>
+    <div class="folha">
+      <h1 id="t-jajogou" tabindex="-1">Você já palpitou!</h1>
+      <p class="sub">Cada pessoa palpita uma vez só. Aguarde o resultado no evento.</p>
+    </div>
+  </section>
+
+  <div class="aviso-rede" id="erro-rede" role="alertdialog" aria-labelledby="erro-rede-titulo" hidden>
+    <div class="cartao-aviso">
+      <div class="mascote-slot medio" data-estado="ops"></div>
+      <strong id="erro-rede-titulo">Sem conexão</strong>
+      <p id="erro-rede-msg">Não deu para falar com o servidor. Seu palpite não se perdeu: tente de novo.</p>
+      <button class="btn principal" id="btn-tentar" type="button">Tentar de novo</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

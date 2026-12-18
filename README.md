@@ -1,4 +1,4 @@
-# Palpite DAE de Jundiaí
+# Palpite DAE Jundiaí
 
 Segundo quiz do evento: cada pessoa dá um palpite (quantas gotas cabem na caixa). Página própria, QR Code próprio e ranking só para a organização, na planilha do Google.
 

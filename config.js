@@ -1,4 +1,4 @@
-// Configuração do Palpite DAE de Jundiaí.
+// Configuração do Palpite DAE Jundiaí.
 // API_URL: cole aqui a URL do web app do Apps Script (termina em /exec).
 export const CONFIG = {
   API_URL: "https://script.google.com/macros/s/AKfycbxgKgP90QipX4TvTlQwN_54NJIgI9tICWLoVBPTSjYp6rM771xgIakHk9GZmv5rCUUjBg/exec",
@@ -16,7 +16,7 @@ export const CONFIG = {
     surpresa: "assets/mascote/surpresa.webp"          // reserva
   },
   MARCA: {
-    titulo: "Palpite DAE de Jundiaí",
+    titulo: "Palpite DAE Jundiaí",
     selo: "DAE Jundiaí",
     logo: "assets/logo-dae.svg" // logotipo do DAE (versão negativa, branca)
   }

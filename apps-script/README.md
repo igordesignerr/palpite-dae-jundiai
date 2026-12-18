@@ -2,7 +2,7 @@
 
 O `Codigo.gs` desta pasta fica fora do deploy (`.vercelignore`). Ele usa a mesma planilha do Quiz e cria abas novas (`Palpites` e `Ranking dos palpites`), sem mexer nas abas do quiz.
 
-1. Entre em https://script.google.com com a conta da E3 e clique em **Novo projeto**. Dê o nome **Palpite DAE de Jundiaí**.
+1. Entre em https://script.google.com com a conta da E3 e clique em **Novo projeto**. Dê o nome **Palpite DAE Jundiaí**.
 2. Apague o conteúdo de `Código.gs` e cole todo o `Codigo.gs` desta pasta. Salve.
 3. No seletor de funções, escolha **`prepararPlanilha`** e clique em **Executar**. Autorize quando o Google pedir (só na primeira vez). Isso cria as duas abas e instala o gatilho que reordena o ranking.
 4. **Implantar > Nova implantação > Aplicativo da Web**: Executar como **Eu**, Quem tem acesso **Qualquer pessoa**.

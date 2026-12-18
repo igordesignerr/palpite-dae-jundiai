@@ -1,5 +1,5 @@
 /**
- * Palpite DAE de Jundiaí - back-end (Google Apps Script, web app).
+ * Palpite DAE Jundiaí - back-end (Google Apps Script, web app).
  * Cada pessoa envia um palpite (número inteiro). O servidor grava o horário de Brasília,
  * com milésimos, e monta a aba "Ranking dos palpites".
  * O número real NUNCA passa pelo site: a organização digita na célula B1 da aba "Ranking dos palpites".
